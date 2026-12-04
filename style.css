@@ -1,7 +1,7 @@
 :root{
     --cor-primaria: #000000;
     --cor-segundaria: #000000;
-    --cor-fundo: #977b7b;
+    --cor-fundo: #ffffff;
     --cor-texto: #151428;
     --cor-contraste: #ffffff;
     --cor-botao: #000000;
@@ -106,4 +106,3 @@ header {
             background-color: var(--cor-primaria);
             border-radius: 50%;
         }
-
